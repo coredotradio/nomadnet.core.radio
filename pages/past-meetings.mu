@@ -14,6 +14,12 @@
 
 `FTc8a06a`!What we've talked about`!`f
 
+>>`BT1a1109`FTc8a06aAmateur Radio Logging
+
+`FT9a7040November 3, 2026 — Victoria Y. K8VSY`f
+
+Victoria Y. K8VSY covered a non-exhaustive list of software for logging two-way contacts made via amateur radio, including what makes up a two-way contact and a decent logbook. The talk reviewed the differences, similarities, and pros/cons of some of the most popular logging software available, and finished with "Digital Contact Verification Services" and a deep dive into their integrations with each other.
+
 >>`BT1a1109`FTc8a06aOpen Source Radio Projects: Hammunition, Skid Finder, and SolarStorm Scout
 
 `FT9a7040October 13, 2026 — Moshe "ChiefGyk3D"`f

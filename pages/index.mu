@@ -22,17 +22,16 @@ CORE is an informal community for anyone enthusiastic or curious about radio —
 
 >`BT2b1c0e`FTff6e00Next Meeting
 
-`FTff6e00`!Tuesday, November 3, 2026`!`f
+`FTff6e00`!Tuesday, December 1, 2026`!`f
 
-`!Amateur Radio Logging`!
-`FT9a7040Victoria Y. K8VSY`f
+`!Holiday Hangout`!
 
 `FTc8a06a`! When`!`f        6:00–9:00 PM
 `FTc8a06a`! Where`!`f       CGI, 570 Polaris Pkwy, Suite 200, Westerville, Ohio 43082
 `FTc8a06a`! Finding Us`!`f  Second floor, at the end of the hallway
 `FTc8a06a`! RSVP`!`f        `[tally.so/r/2E04Vj`https://tally.so/r/2E04Vj]
 
-Amateur Radio Logging, by K8VSY, will cover a non-exhaustive list of software for logging two-way contacts made via amateur radio. What makes up a two-way contact and a decent logbook will be covered. Additionally, the following will be reviewed: differences, similarities, and pros/cons about some of the most popular logging software available. Finally, "Digital Contact Verification Services" will be addressed, along with a deep dive into their integrations with each other.
+Come join us for a holiday get-together. There'll be lightning talks, a soda exchange, and pizza. Bring a soda to add to the soda exchange. If you can't, or you forget, there will be plenty. Nobody will go thirsty! If you have a radio that you need help with, bring that along and we might be able to help you with that as well.
 
 >`BT2b1c0e`FTff6e00Meetings
 
