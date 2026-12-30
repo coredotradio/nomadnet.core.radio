@@ -22,16 +22,18 @@ CORE is an informal community for anyone enthusiastic or curious about radio —
 
 >`BT2b1c0e`FTff6e00Next Meeting
 
-`FTff6e00`!Tuesday, December 1, 2026`!`f
+`FTff6e00`!Tuesday, January 5, 2027`!`f
 
-`!Holiday Hangout`!
+`!Meshtastic and MeshCore in Central Ohio`!
 
 `FTc8a06a`! When`!`f        6:00–9:00 PM
 `FTc8a06a`! Where`!`f       CGI, 570 Polaris Pkwy, Suite 200, Westerville, Ohio 43082
 `FTc8a06a`! Finding Us`!`f  Second floor, at the end of the hallway
 `FTc8a06a`! RSVP`!`f        `[tally.so/r/2E04Vj`https://tally.so/r/2E04Vj]
 
-Come join us for a holiday get-together. There'll be lightning talks, a soda exchange, and pizza. Bring a soda to add to the soda exchange. If you can't, or you forget, there will be plenty. Nobody will go thirsty! If you have a radio that you need help with, bring that along and we might be able to help you with that as well.
+Scott McCrory (KE8SAU) will share how Meshtastic and MeshCore send off-grid text messages over inexpensive radios, and how to join the mesh in Central Ohio.
+
+In a second part, he'll dive deeper into how local terrain affects your signal. Columbus is less flat than it looks, and its ridges, ravines, and buildings can limit a radio's range to a few miles. Using real radio path studies of a station in Worthington, we'll examine where signals get blocked, how to check your own location's reach with online tools, and where well-placed nodes can improve coverage for everyone.
 
 >`BT2b1c0e`FTff6e00Meetings
 
