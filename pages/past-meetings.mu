@@ -14,6 +14,12 @@
 
 `FTc8a06a`!What we've talked about`!`f
 
+>>`BT1a1109`FTc8a06aHoliday Hangout
+
+`FT9a7040December 1, 2026`f
+
+Our holiday get-together, with lightning talks, a soda exchange, and pizza.
+
 >>`BT1a1109`FTc8a06aAmateur Radio Logging
 
 `FT9a7040November 3, 2026 — Victoria Y. K8VSY`f

@@ -16,21 +16,22 @@
 
 We meet the first Tuesday of every month. Doors open at 6 PM and talks start at 6:30. Talks get scheduled as people volunteer them, so the further out you look, the more TBD you'll find. Want to fill one of those in? Email hello@core.radio or grab an admin on Discord.
 
->>`BT1a1109`FTc8a06aDecember 1, 2026
-
-`!Holiday Hangout`!
-
-`[ Details & RSVP`:/page/index.mu]
-
 >>`BT1a1109`FTc8a06aJanuary 5, 2027
 
-`FT9a7040Talk to be announced`f
+`!Meshtastic and MeshCore in Central Ohio`!
+`FT9a7040Scott McCrory KE8SAU`f
+
+`[ Details & RSVP`:/page/index.mu]
 
 >>`BT1a1109`FTc8a06aFebruary 2, 2027
 
 `FT9a7040Talk to be announced`f
 
 >>`BT1a1109`FTc8a06aMarch 2, 2027
+
+`FT9a7040Talk to be announced`f
+
+>>`BT1a1109`FTc8a06aApril 6, 2027
 
 `FT9a7040Talk to be announced`f
 
